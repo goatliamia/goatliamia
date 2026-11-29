@@ -67,19 +67,19 @@
   <g clip-path="url(#r_d_m_track_clip)">
     <!-- Subtle 50-Week Real Contribution Ridge Silhouette in Background -->
     <g opacity="0.34">
-      <rect x="596" y="112" width="12" height="24" fill="url(#r_d_m_d25)"/>
-      <rect x="612" y="84" width="12" height="52" fill="url(#r_d_m_d50)"/>
-      <rect x="628" y="104" width="12" height="32" fill="url(#r_d_m_d25)"/>
-      <rect x="644" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
-      <rect x="660" y="120" width="12" height="16" fill="url(#r_d_m_d25)"/>
-      <rect x="676" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
-      <rect x="708" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
-      <rect x="724" y="124" width="12" height="12" fill="url(#r_d_m_d25)"/>
-      <rect x="740" y="96" width="12" height="40" fill="url(#r_d_m_d50)"/>
-      <rect x="756" y="112" width="12" height="24" fill="url(#r_d_m_d25)"/>
-      <rect x="772" y="120" width="12" height="16" fill="url(#r_d_m_d25)"/>
-      <rect x="788" y="116" width="12" height="20" fill="url(#r_d_m_d25)"/>
-      <rect x="804" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
+      <rect x="580" y="112" width="12" height="24" fill="url(#r_d_m_d25)"/>
+      <rect x="596" y="84" width="12" height="52" fill="url(#r_d_m_d50)"/>
+      <rect x="612" y="104" width="12" height="32" fill="url(#r_d_m_d25)"/>
+      <rect x="628" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
+      <rect x="644" y="120" width="12" height="16" fill="url(#r_d_m_d25)"/>
+      <rect x="660" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
+      <rect x="692" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
+      <rect x="708" y="124" width="12" height="12" fill="url(#r_d_m_d25)"/>
+      <rect x="724" y="96" width="12" height="40" fill="url(#r_d_m_d50)"/>
+      <rect x="740" y="112" width="12" height="24" fill="url(#r_d_m_d25)"/>
+      <rect x="756" y="120" width="12" height="16" fill="url(#r_d_m_d25)"/>
+      <rect x="772" y="116" width="12" height="20" fill="url(#r_d_m_d25)"/>
+      <rect x="788" y="128" width="12" height="8" fill="url(#r_d_m_d25)"/>
     </g>
 
     <!-- Parallax High-Altitude Pixel Clouds -->
