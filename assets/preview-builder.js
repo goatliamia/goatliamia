@@ -1465,12 +1465,12 @@ function buildProjectCardSvg({
   "streakDays": 0
 };
   const DEFAULT_CLOCK = {
-  "timeOfDay": "day",
-  "localTimeStr": "10:57"
+  "timeOfDay": "night",
+  "localTimeStr": "19:19"
 };
   const CARD_STARS = {
   "trajectory": 11,
-  "archify": 112767
+  "archify": 112874
 };
   return {
     ACCENTS,
