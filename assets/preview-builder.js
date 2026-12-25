@@ -1466,11 +1466,11 @@ function buildProjectCardSvg({
 };
   const DEFAULT_CLOCK = {
   "timeOfDay": "night",
-  "localTimeStr": "19:13"
+  "localTimeStr": "02:00"
 };
   const CARD_STARS = {
   "trajectory": 11,
-  "archify": 113995
+  "archify": 114056
 };
   return {
     ACCENTS,
