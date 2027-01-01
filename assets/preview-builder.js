@@ -1452,25 +1452,25 @@ function buildProjectCardSvg({
     53,
     35,
     42,
-    7,
+    8,
     5,
     1,
+    4,
     0,
-    0,
-    0
+    17
   ],
-  "totalCommits": 555,
-  "recentCommits30d": 2,
-  "recentCommits7d": 0,
-  "streakDays": 0
+  "totalCommits": 577,
+  "recentCommits30d": 23,
+  "recentCommits7d": 17,
+  "streakDays": 1
 };
   const DEFAULT_CLOCK = {
-  "timeOfDay": "day",
-  "localTimeStr": "09:00"
+  "timeOfDay": "night",
+  "localTimeStr": "19:56"
 };
   const CARD_STARS = {
   "trajectory": 11,
-  "archify": 116298
+  "archify": 116505
 };
   return {
     ACCENTS,
